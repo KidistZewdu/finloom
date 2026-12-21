@@ -1,18 +1,10 @@
-<p align="center">
-  <img src="docs/media/finloom.png" alt="Finloom, two fish weaving a loop of light around a golden seed" width="100%">
-</p>
+# Finloom
 
-<p align="center">
-  <strong>How much coral can two fish grow in a minute?</strong><br>
-  Guide a pair of reef fish through 50 floating seeds and 20 prickly urchins.
-</p>
+[**Play Finloom**](https://kidistzewdu.github.io/finloom/) · [Download for offline play](https://github.com/KidistZewdu/finloom/releases/latest/download/Finloom.html) · [Your first loop](#your-first-loop) · [Keep your reef](#keep-your-reef)
 
-<p align="center">
-  <a href="https://kidistzewdu.github.io/finloom/"><strong>Play now</strong></a> &nbsp; ✦ &nbsp;
-  <a href="https://github.com/KidistZewdu/finloom/releases/latest/download/Finloom.html">Download for offline play</a> &nbsp; ✦ &nbsp;
-  <a href="#your-first-loop">Your first loop</a> &nbsp; ✦ &nbsp;
-  <a href="#keep-your-reef">Keep your reef</a>
-</p>
+[![Two reef fish circle a glowing seed in Finloom](docs/media/finloom.png)](https://kidistzewdu.github.io/finloom/)
+
+How much coral can two fish grow in a minute? Guide a pair of reef fish through 50 floating seeds and 20 prickly urchins. Play in your browser or download a copy to keep offline.
 
 ## Your first loop
 
